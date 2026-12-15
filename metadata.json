@@ -1,0 +1,8 @@
+{
+  "name": "SKSU BSCS Early-Warning System",
+  "description": "Browser-based academic risk early-warning system, retention matching, and Python 3 ML thesis prototype for the Bachelor of Science in Computer Science program at Sultan Kudarat State University.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
